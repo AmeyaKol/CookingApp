@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #6200ee;
+  --secondary: #03dac6;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile-friendly touch targets */
+button, a {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Disable pull-to-refresh on mobile browsers when appropriate */
+body {
+  overscroll-behavior-y: contain;
+}
